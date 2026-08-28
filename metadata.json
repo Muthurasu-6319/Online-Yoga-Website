@@ -1,0 +1,6 @@
+{
+  "name": "PranaVeda Online Yoga Studio",
+  "description": "Live online yoga classes with WhatsApp enquiry, UPI and card payment options, interactive schedule, trial booking, and guided breathing exercises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
